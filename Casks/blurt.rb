@@ -1,6 +1,6 @@
 cask "blurt" do
-  version "0.2"
-  sha256 "6aa31d17cb044993d69c6a658235954cbd23858b99205aec993b89600aec4231"
+  version "0.3"
+  sha256 "5c5617634467ec2d8493eed1a08232d16a71ed43e7f7e22fcdba3aa80b3d78b8"
 
   url "https://github.com/lightware-dev/blurt/releases/download/v#{version}/Blurt-#{version}-macOS.zip",
       verified: "github.com/lightware-dev/blurt/"
